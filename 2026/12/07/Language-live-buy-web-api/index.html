@@ -7,7 +7,7 @@
 <meta property="og:locale">
 <meta property="og:image" content="https://pub-d7e550ef212547d888a6e01348459946.r2.dev/ecom/language/landing.png">
 <meta property="article:published_time" content="2026-12-07T06:30:00.000Z">
-<meta property="article:modified_time" content="2026-12-12T01:46:52.533Z">
+<meta property="article:modified_time" content="2026-12-15T10:31:31.518Z">
 <meta property="article:author" content="Allen">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://pub-d7e550ef212547d888a6e01348459946.r2.dev/ecom/language/landing.png"><link rel="shortcut icon" href="/img/kiwibird.png"><link rel="canonical" href="https://chi-keke.github.io/2026/12/07/Language-live-buy-web-api/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=4.13.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.33/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = {
@@ -55,7 +55,7 @@
   isHome: false,
   isHighlightShrink: false,
   isToc: true,
-  postUpdate: '2026-12-12 09:46:52'
+  postUpdate: '2026-12-15 18:31:31'
 }</script><script>(win=>{
       win.saveToLocal = {
         set: (key, value, ttl) => {
@@ -152,7 +152,7 @@
         }
       }
       detectApple()
-    })(window)</script><meta name="generator" content="Hexo 7.2.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://i.imgur.com/q4xr50n.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">278</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">54</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">41</div></a></div><hr class="custom-hr"/></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('https://pub-d7e550ef212547d888a6e01348459946.r2.dev/ecom/language/landing.png')"><nav id="nav"><span id="blog-info"><a href="/" title="平屋慢生活"><span class="site-name">平屋慢生活</span></a></span><div id="menus"><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">LiveBuy 直播後台的多語系怎麼設計？</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2026-12-07T06:30:00.000Z" title="Created 2026-12-07 14:30:00">2026-12-07</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-12T01:46:52.533Z" title="Updated 2026-12-12 09:46:52">2026-12-12</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/Language/">Language</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="LiveBuy 直播後台的多語系怎麼設計？"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post Views:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><p>要讓直播後台有多語系，先把「開始直播」翻成英文，再把每個按鈕都翻好，這樣就完成了嗎？</p>
+    })(window)</script><meta name="generator" content="Hexo 7.2.0"></head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="https://i.imgur.com/q4xr50n.png" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">278</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">54</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">41</div></a></div><hr class="custom-hr"/></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('https://pub-d7e550ef212547d888a6e01348459946.r2.dev/ecom/language/landing.png')"><nav id="nav"><span id="blog-info"><a href="/" title="平屋慢生活"><span class="site-name">平屋慢生活</span></a></span><div id="menus"><div id="toggle-menu"><a class="site-page" href="javascript:void(0);"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">LiveBuy 直播後台的多語系怎麼設計？</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2026-12-07T06:30:00.000Z" title="Created 2026-12-07 14:30:00">2026-12-07</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-15T10:31:31.518Z" title="Updated 2026-12-15 18:31:31">2026-12-15</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/Language/">Language</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="LiveBuy 直播後台的多語系怎麼設計？"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post Views:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><p>要讓直播後台有多語系，先把「開始直播」翻成英文，再把每個按鈕都翻好，這樣就完成了嗎？</p>
 <p>翻譯文字準備好了，頁面還得知道該拿哪一種語言。使用者在 91APP 後台偏好英文，進入 LiveBuy 應該看到英文；某次請求指定中文，又該聽誰的？如果連登入都失敗了，門口那張「無權限」告示又要用什麼語言？</p>
 <div class="tabs" id="live-buy-web-api"><ul class="nav-tabs"><button type="button" class="tab  active" data-href="live-buy-web-api-1">誰決定這次用哪種語言</button><button type="button" class="tab " data-href="live-buy-web-api-2">前端什麼時候知道語系</button><button type="button" class="tab " data-href="live-buy-web-api-3">一個頁面要拿多少翻譯</button><button type="button" class="tab " data-href="live-buy-web-api-4">連登入都失敗，怎麼顯示錯誤</button><button type="button" class="tab " data-href="live-buy-web-api-5">翻譯文字放在哪裡</button><button type="button" class="tab " data-href="live-buy-web-api-6">新翻譯要怎麼上線</button></ul><div class="tab-contents"><div class="tab-item-content active" id="live-buy-web-api-1"><style id="lb-article-style">
 #article-container #live-buy-web-api {
@@ -337,7 +337,7 @@
   background: #fffaf3;
   box-shadow: 0 10px 24px rgba(86, 54, 35, .07);
 }
-#article-container #live-buy-web-api .lb-diagram pre.mermaid {
+#article-container #live-buy-web-api .lb-diagram .mermaid-wrap {
   margin: 0;
   padding: 0;
 }
@@ -402,15 +402,17 @@
 <h2 id="「使用者偏好」從哪裡查？"><a href="#「使用者偏好」從哪裡查？" class="headerlink" title="「使用者偏好」從哪裡查？"></a>「使用者偏好」從哪裡查？</h2><p>Middleware 從 SSO 的第一個 <code>ShopId</code> 取得 <code>SupplierId</code>，再用 <code>SupplierId</code> 與 <code>UserId</code> 到 DynamoDB 找偏好。商店在這裡幫忙辨認要查哪筆資料</p>
 <p><strong>偏好語系的查詢路徑</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 flowchart TD
-    sso["SSO：第一個 ShopId、UserId"] --> shop["商店資訊：ShopId 對應 SupplierId"]
-    shop --> ddb["DynamoDB：SupplierId + UserId 查偏好"]
-    ddb --> culture["這次 Request 的 CurrentUICulture"]
+    sso[&quot;SSO：第一個 ShopId、UserId&quot;] --&gt; shop[&quot;商店資訊：ShopId 對應 SupplierId&quot;]
+    shop --&gt; ddb[&quot;DynamoDB：SupplierId + UserId 查偏好&quot;]
+    ddb --&gt; culture[&quot;這次 Request 的 CurrentUICulture&quot;]
     classDef source fill:#fffaf3,stroke:#ad8569,color:#44362f,stroke-width:1.5px
     classDef result fill:#e9c99d,stroke:#966842,color:#44362f,stroke-width:2px
     class sso,shop,ddb source
-    class culture result</pre>
+    class culture result
+  </pre></div>
 </div>
 
 
@@ -427,16 +429,18 @@ flowchart TD
 </ol>
 <p><strong>從進站到拿到語系的往返</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 sequenceDiagram
     participant ui as 前端
     participant api as LiveBuy WebAPI
-    ui->>api: 取得環境設定
-    api-->>ui: frontend settings
-    ui->>api: checkAuth
-    api-->>ui: 已登入
-    ui->>api: current-locale
-    api-->>ui: en-US</pre>
+    ui-&gt;&gt;api: 取得環境設定
+    api--&gt;&gt;ui: frontend settings
+    ui-&gt;&gt;api: checkAuth
+    api--&gt;&gt;ui: 已登入
+    ui-&gt;&gt;api: current-locale
+    api--&gt;&gt;ui: en-US
+  </pre></div>
 </div>
 
 <p>例如 SSO 告訴我們：<code>UserId = u-123</code>、第一個 <code>ShopId = 17</code>。商店資料查出 <code>SupplierId = 900</code>，DynamoDB 裡 <code>900_u-123</code> 的偏好是 <code>en-US</code>。這次沒有有效的 <code>lang</code> Query 或 Cookie，環境也允許英文，那 <code>current-locale</code> 回來的就是 <code>&quot;en-US&quot;</code>。</p>
@@ -445,18 +449,20 @@ sequenceDiagram
 <p>因此翻譯本身可以被拆成模組。<code>translation.config.ts</code> 看目前路由，挑出該頁需要的模組，走到 <code>/live-events</code>，就會選到 <code>frontend.common</code> 和 <code>frontend.live_events</code>，換成其他頁面，專屬模組也跟著換</p>
 <p><strong>路由如何變成模組清單</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 flowchart TD
-    route["/live-events 路由"] --> select["translation.config.ts 選模組"]
-    select --> common["frontend.common"]
-    select --> events["frontend.live_events"]
-    common --> request["client-modules/en-US"]
-    events --> request
-    request --> display["i18next 顯示文字"]
+    route[&quot;&#x2F;live-events 路由&quot;] --&gt; select[&quot;translation.config.ts 選模組&quot;]
+    select --&gt; common[&quot;frontend.common&quot;]
+    select --&gt; events[&quot;frontend.live_events&quot;]
+    common --&gt; request[&quot;client-modules&#x2F;en-US&quot;]
+    events --&gt; request
+    request --&gt; display[&quot;i18next 顯示文字&quot;]
     classDef source fill:#fffaf3,stroke:#ad8569,color:#44362f,stroke-width:1.5px
     classDef focus fill:#e9c99d,stroke:#966842,color:#44362f,stroke-width:2px
     class route,select,common,events,display source
-    class request focus</pre>
+    class request focus
+  </pre></div>
 </div>
 
 <p>於是，前端拿著上一支 API 回來的 <code>en-US</code>，只要這兩份菜單</p>
@@ -473,20 +479,22 @@ flowchart TD
 
 <p><strong>登入頁與錯誤頁的分流</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 flowchart TD
-    entry["進入站台"] --> auth{"checkAuth"}
-    auth -- "已登入" --> protected["受保護頁面：current-locale"]
-    auth -- "尚未登入" --> oidc["嘗試 OIDC 登入"]
-    auth -- "呼叫錯誤" --> error["/no-permission"]
-    error --> locale["公開環境設定：defaultLocale"]
-    locale --> texts["client-modules/zh-HK：AllowAnonymous"]
+    entry[&quot;進入站台&quot;] --&gt; auth{&quot;checkAuth&quot;}
+    auth -- &quot;已登入&quot; --&gt; protected[&quot;受保護頁面：current-locale&quot;]
+    auth -- &quot;尚未登入&quot; --&gt; oidc[&quot;嘗試 OIDC 登入&quot;]
+    auth -- &quot;呼叫錯誤&quot; --&gt; error[&quot;&#x2F;no-permission&quot;]
+    error --&gt; locale[&quot;公開環境設定：defaultLocale&quot;]
+    locale --&gt; texts[&quot;client-modules&#x2F;zh-HK：AllowAnonymous&quot;]
     classDef source fill:#fffaf3,stroke:#ad8569,color:#44362f,stroke-width:1.5px
     classDef public fill:#e9c99d,stroke:#966842,color:#44362f,stroke-width:2px
     classDef warn fill:#f7e1d8,stroke:#bb7b68,color:#543d34,stroke-width:1.5px
     class entry,auth,protected,oidc source
     class locale,texts public
-    class error warn</pre>
+    class error warn
+  </pre></div>
 </div>
 
 <p>這就是 <code>client-modules/{locale}</code> 標上 <code>[AllowAnonymous]</code> 的原因，它得讓還沒有登入身分的人也拿得到「無權限」那幾個字。這個公開入口拿的是<strong>指定模組的翻譯文字</strong>，有權限頁面用來取得個人偏好結果的 <code>current-locale</code>，仍然需要身分</p>
@@ -502,20 +510,22 @@ flowchart TD
 </ol>
 <p><strong>建置時，翻譯如何進入 image</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 flowchart TD
-    api["Translation API：模組清單"] --> init["translation.cake：Init Translation"]
-    config["translation_config.json：Modules、Locales"] -. "查詢失敗時沿用 Modules" .-> init
-    init --> autogen["translations-autogen：取得翻譯並產生檔案"]
-    autogen --> json["i18n/ JSON 翻譯檔"]
-    autogen --> cs["AutoGenerated/ 靜態類別"]
-    json --> image["Docker image"]
-    cs --> image
-    image --> pod["Pod：本機檔案與快取"]
+    api[&quot;Translation API：模組清單&quot;] --&gt; init[&quot;translation.cake：Init Translation&quot;]
+    config[&quot;translation_config.json：Modules、Locales&quot;] -. &quot;查詢失敗時沿用 Modules&quot; .-&gt; init
+    init --&gt; autogen[&quot;translations-autogen：取得翻譯並產生檔案&quot;]
+    autogen --&gt; json[&quot;i18n&#x2F; JSON 翻譯檔&quot;]
+    autogen --&gt; cs[&quot;AutoGenerated&#x2F; 靜態類別&quot;]
+    json --&gt; image[&quot;Docker image&quot;]
+    cs --&gt; image
+    image --&gt; pod[&quot;Pod：本機檔案與快取&quot;]
     classDef source fill:#fffaf3,stroke:#ad8569,color:#44362f,stroke-width:1.5px
     classDef focus fill:#e9c99d,stroke:#966842,color:#44362f,stroke-width:2px
     class api,config,init,autogen,json,cs,pod source
-    class image focus</pre>
+    class image focus
+  </pre></div>
 </div>
 
 <h2 id="讀取翻譯的-client-如何接進程式"><a href="#讀取翻譯的-client-如何接進程式" class="headerlink" title="讀取翻譯的 client 如何接進程式"></a>讀取翻譯的 client 如何接進程式</h2><ul>
@@ -528,21 +538,23 @@ flowchart TD
 <p>這個做法無法達成目的的原因在於，假設線上有 A、B、C 三個 Pod，請求只打到 A，A 的本機檔案變新，下一個使用者卻被分到 B，看到的還是舊字。再下一個到 C，又是另一張舊菜單。翻譯內容變成抽籤，A 一重啟還會從原本的 image 版本開始</p>
 <p><strong>同一個 image、三個 Pod 的版本落差</strong></p>
 <div class="lb-diagram">
-<pre class="mermaid">%%{init: {"theme": "base", "themeVariables": {"primaryColor": "#fff5e7", "primaryBorderColor": "#a67551", "primaryTextColor": "#44362f", "lineColor": "#9b765c", "secondaryColor": "#f2dfc8", "tertiaryColor": "#fffaf3", "background": "#fffaf3", "actorBkg": "#f2dfc8", "actorBorder": "#a67551", "actorTextColor": "#44362f", "signalColor": "#80583f", "signalTextColor": "#44362f", "fontFamily": "Noto Sans TC, sans-serif", "fontSize": "15px"}}}%%
+<div class="mermaid-wrap"><pre class="mermaid-src" hidden>
+  %%{init: {&quot;theme&quot;: &quot;base&quot;, &quot;themeVariables&quot;: {&quot;primaryColor&quot;: &quot;#fff5e7&quot;, &quot;primaryBorderColor&quot;: &quot;#a67551&quot;, &quot;primaryTextColor&quot;: &quot;#44362f&quot;, &quot;lineColor&quot;: &quot;#9b765c&quot;, &quot;secondaryColor&quot;: &quot;#f2dfc8&quot;, &quot;tertiaryColor&quot;: &quot;#fffaf3&quot;, &quot;background&quot;: &quot;#fffaf3&quot;, &quot;actorBkg&quot;: &quot;#f2dfc8&quot;, &quot;actorBorder&quot;: &quot;#a67551&quot;, &quot;actorTextColor&quot;: &quot;#44362f&quot;, &quot;signalColor&quot;: &quot;#80583f&quot;, &quot;signalTextColor&quot;: &quot;#44362f&quot;, &quot;fontFamily&quot;: &quot;Noto Sans TC, sans-serif&quot;, &quot;fontSize&quot;: &quot;15px&quot;}}}%%
 flowchart TD
-    image["既有 image：舊翻譯"] --> a["Pod A"]
-    image --> b["Pod B"]
-    image --> c["Pod C"]
-    fetch["臨時 Fetch 請求"] -. "只命中 A" .-> a
-    a --> newer["新翻譯"]
-    b --> older["舊翻譯"]
-    c --> older
+    image[&quot;既有 image：舊翻譯&quot;] --&gt; a[&quot;Pod A&quot;]
+    image --&gt; b[&quot;Pod B&quot;]
+    image --&gt; c[&quot;Pod C&quot;]
+    fetch[&quot;臨時 Fetch 請求&quot;] -. &quot;只命中 A&quot; .-&gt; a
+    a --&gt; newer[&quot;新翻譯&quot;]
+    b --&gt; older[&quot;舊翻譯&quot;]
+    c --&gt; older
     classDef source fill:#fffaf3,stroke:#ad8569,color:#44362f,stroke-width:1.5px
     classDef focus fill:#e9c99d,stroke:#966842,color:#44362f,stroke-width:2px
     classDef stale fill:#ede8e1,stroke:#a99d92,color:#594d45,stroke-width:1.5px
     class image,a,b,c,fetch source
     class newer focus
-    class older stale</pre>
+    class older stale
+  </pre></div>
 </div>
 
 <p>這也是目前多語系設計上的缺點</p></div></div><div class="tab-to-top"><button type="button" aria-label="scroll to top"><i class="fas fa-arrow-up"></i></button></div></div>
